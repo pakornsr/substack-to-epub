@@ -2,8 +2,6 @@
 
 เว็บเครื่องมือขนาดเล็กสำหรับแปลงบทความสาธารณะบน **Substack** ให้เป็นไฟล์ **EPUB 3.0** เพื่อเปิดอ่านแบบออฟไลน์บน Apple Books, Kindle, Kobo หรือ Boox ได้อย่างสบายตา — ทำงานแบบ Zero-Dependency บน **Cloudflare Pages Functions**
 
-**Live Demo:** https://substack-to-epub.pages.dev
-
 ---
 
 ## จุดเด่น
