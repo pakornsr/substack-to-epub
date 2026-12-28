@@ -1,0 +1,15 @@
+{
+  "name": "substack-to-epub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert public Substack articles into clean EPUB 3.0 ebooks via Cloudflare Pages Functions",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test test/convert.test.mjs",
+    "deploy": "npx wrangler pages deploy public --project-name=substack-to-epub"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
